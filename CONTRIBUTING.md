@@ -25,7 +25,7 @@ cp dankcalendar ~/.local/bin/
 Reload after changes:
 
 ```bash
-dms ipc call plugins reload dankCalendar
+hype ipc call plugins reload dankCalendar
 ```
 
 ## Project structure
